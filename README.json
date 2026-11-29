@@ -16,10 +16,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:24:20Z",
-            "open_issues": 1398,
+            "open_issues": 1396,
             "owner": "grpc",
             "repo": "grpc",
-            "stars": 45460,
+            "stars": 45468,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:14.406Z"
@@ -37,10 +37,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:24:20Z",
-            "open_issues": 1398,
+            "open_issues": 1396,
             "owner": "grpc",
             "repo": "grpc",
-            "stars": 45460,
+            "stars": 45468,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:14.406Z"
@@ -58,10 +58,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:24:20Z",
-            "open_issues": 1398,
+            "open_issues": 1396,
             "owner": "grpc",
             "repo": "grpc",
-            "stars": 45460,
+            "stars": 45468,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:14.406Z"
@@ -106,10 +106,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:24:20Z",
-            "open_issues": 1398,
+            "open_issues": 1396,
             "owner": "grpc",
             "repo": "grpc",
-            "stars": 45460,
+            "stars": 45468,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:14.406Z"
@@ -127,10 +127,10 @@
             "language": "C++",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T14:24:20Z",
-            "open_issues": 1398,
+            "open_issues": 1396,
             "owner": "grpc",
             "repo": "grpc",
-            "stars": 45460,
+            "stars": 45468,
             "topics": []
           },
           "first_seen": "2026-08-28T19:26:14.406Z"
@@ -148,7 +148,7 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T05:39:27Z",
-            "open_issues": 218,
+            "open_issues": 219,
             "owner": "grpc",
             "repo": "grpc-go",
             "stars": 23135,
@@ -180,7 +180,7 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-27T11:23:54Z",
-            "open_issues": 554,
+            "open_issues": 555,
             "owner": "grpc",
             "repo": "grpc-java",
             "stars": 12079,
@@ -716,7 +716,7 @@
                 "open_issues": 79,
                 "owner": "fullstorydev",
                 "repo": "grpcui",
-                "stars": 5936,
+                "stars": 5935,
                 "topics": [
                   "golang",
                   "grpc",
@@ -1062,7 +1062,7 @@
                 "open_issues": 64,
                 "owner": "microcks",
                 "repo": "microcks",
-                "stars": 2099,
+                "stars": 2100,
                 "topics": [
                   "api",
                   "api-testing",
@@ -1420,7 +1420,7 @@
                 "open_issues": 261,
                 "owner": "apache",
                 "repo": "apisix",
-                "stars": 17384,
+                "stars": 17386,
                 "topics": [
                   "ai-gateway",
                   "api",
@@ -1478,8 +1478,8 @@
                 "id": 436039945,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T06:06:12Z",
-                "open_issues": 418,
+                "last_commit": "2026-11-29T14:41:22Z",
+                "open_issues": 423,
                 "owner": "aklivity",
                 "repo": "zilla",
                 "stars": 1672,
@@ -1928,7 +1928,7 @@
                 "open_issues": 61,
                 "owner": "go-kit",
                 "repo": "kit",
-                "stars": 27399,
+                "stars": 27400,
                 "topics": [
                   "go",
                   "golang",
@@ -1982,7 +1982,7 @@
                 "open_issues": 79,
                 "owner": "fullstorydev",
                 "repo": "grpcui",
-                "stars": 5936,
+                "stars": 5935,
                 "topics": [
                   "golang",
                   "grpc",
@@ -2538,7 +2538,7 @@
                 "open_issues": 0,
                 "owner": "Protocol-Lattice",
                 "repo": "thunder",
-                "stars": 121,
+                "stars": 122,
                 "topics": [
                   "api",
                   "backend",
@@ -3057,7 +3057,7 @@
                 "language": "Java",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-26T07:39:48Z",
-                "open_issues": 724,
+                "open_issues": 726,
                 "owner": "line",
                 "repo": "armeria",
                 "stars": 5153,
@@ -3615,7 +3615,7 @@
                 "open_issues": 5,
                 "owner": "Cysharp",
                 "repo": "MagicOnion",
-                "stars": 4463,
+                "stars": 4465,
                 "topics": [
                   "c-sharp",
                   "grpc",
@@ -3670,10 +3670,10 @@
                 "language": "Rust",
                 "license": "MIT",
                 "last_commit": "2026-11-27T21:49:14Z",
-                "open_issues": 322,
+                "open_issues": 323,
                 "owner": "grpc",
                 "repo": "grpc-rust",
-                "stars": 12598,
+                "stars": 12606,
                 "topics": [
                   "async",
                   "grpc",
@@ -3962,7 +3962,7 @@
                 "open_issues": 146,
                 "owner": "stephenh",
                 "repo": "ts-proto",
-                "stars": 2595,
+                "stars": 2596,
                 "topics": [
                   "dataloader",
                   "grpc",
@@ -4660,7 +4660,7 @@
                 "open_issues": 32,
                 "owner": "vietnam-devs",
                 "repo": "coolstore-microservices",
-                "stars": 2533,
+                "stars": 2534,
                 "topics": [
                   "aks",
                   "clean-architecture",
@@ -4784,7 +4784,7 @@
                 "open_issues": 1,
                 "owner": "lucperkins",
                 "repo": "colossus",
-                "stars": 1045,
+                "stars": 1046,
                 "topics": [
                   "bazel",
                   "docker",
@@ -5158,11 +5158,11 @@
                 "id": 23357588,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T10:08:32Z",
-                "open_issues": 367,
+                "last_commit": "2026-11-29T10:08:45Z",
+                "open_issues": 364,
                 "owner": "protocolbuffers",
                 "repo": "protobuf",
-                "stars": 72210,
+                "stars": 72212,
                 "topics": [
                   "marshalling",
                   "protobuf",
@@ -5233,7 +5233,7 @@
                 "open_issues": 130,
                 "owner": "pseudomuto",
                 "repo": "protoc-gen-doc",
-                "stars": 2845,
+                "stars": 2846,
                 "topics": [
                   "documentation-tool",
                   "go",
@@ -6381,7 +6381,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:09:55.664Z",
+    "last_updated": "2026-11-29T16:15:06.327Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of useful resources for gRPC",
